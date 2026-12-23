@@ -1,32 +1,34 @@
-# Thomas (Jack) McCarthy, PMP, SAFe 5 SSM | Senior Technical Program Manager & AI Product Leader
+# Thomas (Jack) McCarthy, PMP | AI Technical Program Manager
 
-**St. Louis, MO · Remote / Open to Relocation**  
-**Education:** Georgia Tech — M.S. in Computer Science (AI/ML), expected May 2028
+**Agentic AI · ML platforms · Enterprise modernization · Technical product delivery**
 
-[Portfolio](https://jack-mccarthy-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/thomas-joseph-mccarthy-iv-23829b151)
+[LinkedIn](https://www.linkedin.com/in/thomas-joseph-mccarthy-iv-23829b151) · [Portfolio](https://jack-mccarthy-portfolio.vercel.app)
 
----
+I lead technical programs at the intersection of engineering, applied AI and business outcomes, with experience spanning enterprise modernization, quantum benchmarking and motorsport analytics.
 
-## Focus
+## Flagship portfolio
 
-Leading complex AI platform programs, autonomous multi-agent systems, model evaluation and governance workflows, and end-to-end technical product delivery from architecture through production launch.
+| Project | What it demonstrates | Evidence |
+|---|---|---|
+| Hermes / Agent-PMO | Local-first agent orchestration, human approvals and evidence-driven delivery | [Repository](https://github.com/jacattac314/Agent-PMO) · [Architecture](https://github.com/jacattac314/Agent-PMO/blob/HEAD/docs/architecture.md) |
+| ModelOps Control Tower | LLM experiment tracking, evaluation, infrastructure and release governance | [Program simulator](https://github.com/jacattac314/ModelOps-Control-Tower-Core-LLM-Program-Simulator) |
+| Auto-TPM Risk Radar | Ticket-level risk modeling and executive reporting using XGBoost and Amazon Bedrock | [Repository](https://github.com/jacattac314/TPM-auto-risk) |
+| TitanFlow | Event-driven financial analytics, paper trading and risk controls | [Repository](https://github.com/jacattac314/Titan-Finance-) |
+| Racing Analytics | Public-data ML pipeline, time-series validation and model interpretability | [Repository](https://github.com/jacattac314/AI-Driven-Racing-Analytics-Optimizing-Lap-Time-Predictions) |
 
----
+## Technical focus
 
-## Selected Public Repositories
+- **Agentic systems:** orchestration, approval gates, local/cloud model routing
+- **Applied ML:** forecasting, classification, feature engineering, evaluation
+- **AI platforms:** Python, FastAPI, AWS, model governance, CI/CD
+- **Program delivery:** architecture decisions, dependency management, risk, launch readiness
 
-| Repository | Overview |
-|---|---|
-| [local-ai-orchestrator](https://github.com/jacattac314/local-ai-orchestrator) | Self-hosted LLM routing layer that ingests OpenRouter, LMSYS Arena, and HuggingFace benchmarks to dynamically route requests by quality, latency, cost, and context requirements. |
-| [fde-agent](https://github.com/jacattac314/fde-agent) | Embedded autonomous operations agent built with FastAPI, Claude, and pluggable enterprise integrations. |
-| [Agent-OS](https://github.com/jacattac314/Agent-OS) | Unified agentic personal-computing environment combining a persistent Markdown knowledge base, hybrid local/cloud LLM planning, and autonomous execution loops. |
-| [Titan-Finance-](https://github.com/jacattac314/Titan-Finance-) | Event-driven trading and financial systems platform separating market ingestion, signal generation, risk controls, execution, and operator visibility into independent services. |
-| [ModelOps-Control-Tower-Core-LLM-Program-Simulator](https://github.com/jacattac314/ModelOps-Control-Tower-Core-LLM-Program-Simulator) | Program management system for frontier model training—unifying experiments, evals, data pipelines, infrastructure signals, and launch readiness gates into one operational view. |
+## Professional experience
 
----
+Enterprise platform modernization, DARPA quantum benchmarking, motorsport ML delivery and AI-assisted archive digitization.
+
+Public repositories are independent portfolio projects or simulations. They are not representations of proprietary employer code or proof of production deployment. Consult each repository for its current implementation status and limitations.
 
 ## Connect
 
-- **Portfolio:** https://jack-mccarthy-portfolio.vercel.app
-- **LinkedIn:** https://www.linkedin.com/in/thomas-joseph-mccarthy-iv-23829b151
-- **GitHub:** https://github.com/jacattac314
+[LinkedIn](https://www.linkedin.com/in/thomas-joseph-mccarthy-iv-23829b151) · [GitHub](https://github.com/jacattac314)
